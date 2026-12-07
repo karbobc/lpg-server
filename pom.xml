@@ -24,7 +24,7 @@
     <log4j2-ttl-thread-context-map.version>1.4.0</log4j2-ttl-thread-context-map.version>
     <retrofit-spring-boot.version>4.2.1</retrofit-spring-boot.version>
     <mybatis-plus.version>3.5.17</mybatis-plus.version>
-    <mybatis-plus-join.version>1.5.9</mybatis-plus-join.version>
+    <mybatis-plus-join.version>1.5.10</mybatis-plus-join.version>
     <springdoc.version>3.2.1</springdoc.version>
     <disruptor.version>4.0.0</disruptor.version>
   </properties>
